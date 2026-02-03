@@ -30,7 +30,7 @@
     "crypto-js": "^4.2.0",
     "jsqr": "^1.4.0",
     "lucide-react": "^0.475.0",
-    "next": "^15.2.0",
+    "next": "15.2.8",
     "otpauth": "^9.4.0",
     "qrcode-generator": "^1.4.4",
     "react": "^18.3.1",
